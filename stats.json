@@ -33,14 +33,25 @@
     "trusted": true
   },
   {
-    "downloads": 32710545,
+    "downloads": 32729475,
     "downloadsText": "32.7M",
-    "end": "2026-11-28",
+    "end": "2026-11-29",
     "owner": "quansync-dev",
     "package": "quansync",
     "provenance": true,
     "staged": false,
-    "start": "2026-11-22",
+    "start": "2026-11-23",
+    "trusted": true
+  },
+  {
+    "downloads": 12316524,
+    "downloadsText": "12.3M",
+    "end": "2026-11-29",
+    "owner": "sxzz",
+    "package": "unplugin-utils",
+    "provenance": true,
+    "staged": true,
+    "start": "2026-11-23",
     "trusted": true
   },
   {
@@ -66,14 +77,14 @@
     "trusted": true
   },
   {
-    "downloads": 7940240,
+    "downloads": 7890522,
     "downloadsText": "7.9M",
-    "end": "2026-11-28",
+    "end": "2026-11-29",
     "owner": "quansync-dev",
     "package": "@quansync/fs",
     "provenance": true,
     "staged": true,
-    "start": "2026-11-22",
+    "start": "2026-11-23",
     "trusted": true
   },
   {
@@ -187,14 +198,14 @@
     "trusted": true
   },
   {
-    "downloads": 41981,
-    "downloadsText": "42K",
-    "end": "2026-11-28",
+    "downloads": 40446,
+    "downloadsText": "40.4K",
+    "end": "2026-11-29",
     "owner": "unplugin",
     "package": "unplugin-isolated-decl",
     "provenance": true,
     "staged": true,
-    "start": "2026-11-22",
+    "start": "2026-11-23",
     "trusted": true
   },
   {
@@ -214,6 +225,17 @@
     "end": "2026-11-29",
     "owner": "unplugin",
     "package": "unplugin-lightningcss",
+    "provenance": true,
+    "staged": true,
+    "start": "2026-11-23",
+    "trusted": true
+  },
+  {
+    "downloads": 26992,
+    "downloadsText": "27K",
+    "end": "2026-11-29",
+    "owner": "unplugin",
+    "package": "unplugin-unused",
     "provenance": true,
     "staged": true,
     "start": "2026-11-23",
@@ -425,6 +447,17 @@
     "package": "@sxzz/create",
     "provenance": true,
     "staged": true,
+    "start": "2026-11-23",
+    "trusted": true
+  },
+  {
+    "downloads": 14,
+    "downloadsText": "14",
+    "end": "2026-11-29",
+    "owner": "sxzz",
+    "package": "vue-simple-props",
+    "provenance": true,
+    "staged": false,
     "start": "2026-11-23",
     "trusted": true
   },
