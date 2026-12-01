@@ -60,7 +60,7 @@ catalogs:
     unplugin-ast: ^0.19.2
     unplugin-combine: ^2.4.0
     unplugin-inline-enum: ^0.8.4
-    unplugin-isolated-decl: ^0.17.0
+    unplugin-isolated-decl: ^0.17.1
     unplugin-lightningcss: ^0.5.0
     unplugin-macros: ^0.23.4
     unplugin-oxc: ^0.6.2
