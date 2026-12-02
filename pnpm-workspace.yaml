@@ -19,7 +19,7 @@ catalog:
 catalogs:
   cli:
     '@sxzz/create': ^0.17.2
-    actionspack: ^0.1.5
+    actionspack: ^0.1.7
     monoman: ^0.8.2
     node-modules-inspector: ^2.7.0
     stale-dep: ^0.9.0
@@ -40,7 +40,7 @@ catalogs:
     obug: ^3.0.0
     pnpm-multi-versions: ^0.6.1
     quansync: ^1.0.0
-    rolldown-plugin-dts: ^0.30.3
+    rolldown-plugin-dts: ^0.30.4
     rolldown-plugin-require-cjs: ^0.4.2
     rolldown-plugin-wasm: ^0.3.2
     rolldown-string: ^0.3.1
