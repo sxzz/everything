@@ -2334,8 +2334,8 @@ packages:
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
 
-  eslint-plugin-jsdoc@65.8.7:
-    resolution: {integrity: sha512-fHpIfNmI4A7E99lzq4gXsf5ZuNejQpLC8ruXz5sxwXGQWKMJ/e+CVWYwn5oyslQL7DdWMPRzPwlb5+NO/iMTOg==}
+  eslint-plugin-jsdoc@65.8.8:
+    resolution: {integrity: sha512-7IWXZf90AKijRn4xz4VMzi0hO8mXDgriXbtPet6sfcxz01NBYNUHEbTYd5DmY4dTHqHKH1DqR/OwxUEHTWW9aQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -2725,8 +2725,8 @@ packages:
   js-tokens@10.0.3:
     resolution: {integrity: sha512-hnxC4JqFGFv1VxK/R5b7j+0IrrwQlaGkMk/QDe6Ft3J58/5EPrsIMuvjwoxGwtemG98IKH0XtgE1nBOxfImggA==}
 
-  js-yaml@5.6.0:
-    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   jsdoc-type-pratt-parser@9.0.1:
@@ -2862,8 +2862,8 @@ packages:
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
 
-  lru-cache@11.6.2:
-    resolution: {integrity: sha512-dc+TJW5SVJQK/tHLKO5WjtqdXQi0VJkBrBHAqC14pcPGlVO1XT5XXv7YhXJfJD+vz6ZLtALz4DHgoj7CfSkLBw==}
+  lru-cache@11.6.3:
+    resolution: {integrity: sha512-bRx0MIfLd1NVOLmgnbTRw81pAj6UkXquFg2M3n6e2f8Bsw2C3Woh0gNMIgYdeZ8pbiPCEGAMBC1iy1FOjVLosg==}
     engines: {node: 20 || >=22}
 
   magic-string-ast@2.1.1:
@@ -3014,8 +3014,8 @@ packages:
   micromark@4.0.3:
     resolution: {integrity: sha512-oGYfQzHSG5dOMovQcJ3fyTmZlWAWpi0XA0sJwJs+i6OT88o1+Jtw/8z0CmdowSLxGhhFK89rQ/oXph/wN02PNw==}
 
-  minimatch@11.0.18:
-    resolution: {integrity: sha512-sL8R+gWZvASkF/qbV/71se5RXpyx5SkNvOZbJUVQX5fHHVnuMKJ5nm3l+pAyr+nlaYuKdRJLikWQDD4w324DvA==}
+  minimatch@11.0.19:
+    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
     engines: {node: 20 || >=22}
 
   mlly@1.8.2:
@@ -4015,7 +4015,7 @@ snapshots:
       '@loaderkit/resolve': 1.0.7
       cjs-module-lexer: 1.4.3
       fflate: 0.8.4
-      lru-cache: 11.6.2
+      lru-cache: 11.6.3
       semver: 7.8.6
       typescript: 5.6.1-rc
       validate-npm-package-name: 5.0.1
@@ -4254,7 +4254,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.18
+      minimatch: 11.0.19
     transitivePeerDependencies:
       - supports-color
 
@@ -4777,7 +4777,7 @@ snapshots:
       eslint-plugin-command: 4.0.0(@typescript-eslint/typescript-estree@8.76.0(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-de-morgan: 2.3.0(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-importer: 0.4.1(eslint@10.17.0(jiti@2.7.0))
-      eslint-plugin-jsdoc: 65.8.7(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+      eslint-plugin-jsdoc: 65.8.8(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-jsonc: 3.4.2(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-n: 18.6.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-oxfmt: 0.37.0(eslint@10.17.0(jiti@2.7.0))(oxfmt@0.83.0)
@@ -4948,7 +4948,7 @@ snapshots:
       '@typescript-eslint/types': 8.76.0
       '@typescript-eslint/visitor-keys': 8.76.0
       debug: 4.4.3
-      minimatch: 11.0.18
+      minimatch: 11.0.19
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -5350,7 +5350,7 @@ snapshots:
     dependencies:
       '@one-ini/wasm': 0.2.3
       commander: 15.1.0
-      minimatch: 11.0.18
+      minimatch: 11.0.19
       verkit: 0.5.0
 
   electron-to-chromium@1.5.513: {}
@@ -5439,7 +5439,7 @@ snapshots:
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)
 
-  eslint-plugin-jsdoc@65.8.7(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.8.8(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
       '@es-joy/jsdoccomment': 1.2.13
@@ -5490,7 +5490,7 @@ snapshots:
       globals: 15.15.0
       globrex: 0.1.2
       ignore: 5.3.2
-      js-yaml: 5.6.0
+      js-yaml: 5.6.1
       semver: 7.8.6
     optionalDependencies:
       typescript: 6.0.3
@@ -5564,7 +5564,7 @@ snapshots:
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
-      minimatch: 11.0.18
+      minimatch: 11.0.19
       parse5: 8.1.1
       pluralize: 8.0.0
       quote-js-string: 0.1.0
@@ -5649,7 +5649,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.18
+      minimatch: 11.0.19
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -5810,7 +5810,7 @@ snapshots:
 
   hosted-git-info@10.1.1:
     dependencies:
-      lru-cache: 11.6.2
+      lru-cache: 11.6.3
 
   html-entities@2.6.0: {}
 
@@ -5850,7 +5850,7 @@ snapshots:
 
   js-tokens@10.0.3: {}
 
-  js-yaml@5.6.0:
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.5
 
@@ -5948,7 +5948,7 @@ snapshots:
       ignore: 7.0.18
       jiti: 2.7.0
       jsonc-parser: 3.3.1
-      minimatch: 11.0.18
+      minimatch: 11.0.19
       oxfmt: 0.83.0
 
   locate-path@6.0.0:
@@ -5957,7 +5957,7 @@ snapshots:
 
   longest-streak@3.1.0: {}
 
-  lru-cache@11.6.2: {}
+  lru-cache@11.6.3: {}
 
   magic-string-ast@2.1.1:
     dependencies:
@@ -6318,7 +6318,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  minimatch@11.0.18:
+  minimatch@11.0.19:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.9
       brace-expansion: 5.1.6
@@ -6405,7 +6405,7 @@ snapshots:
 
   node-modules-tools@2.7.0:
     dependencies:
-      js-yaml: 5.6.0
+      js-yaml: 5.6.1
       p-limit: 7.3.3
       package-manager-detector: 1.10.0
       pathe: 2.0.3
@@ -7256,7 +7256,7 @@ snapshots:
       chokidar: 5.0.0
       destr: 2.0.5
       h3: 1.15.11
-      lru-cache: 11.6.2
+      lru-cache: 11.6.3
       node-fetch-native: 1.6.7
       ofetch: 1.5.1
       ufo: 1.6.4
