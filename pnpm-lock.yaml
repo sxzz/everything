@@ -384,7 +384,7 @@ importers:
         version: 2.4.0(prettier@3.10.3)
       '@sxzz/test-utils':
         specifier: catalog:libs
-        version: 0.5.20(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 0.5.20(@vue/language-core@3.4.6)(rolldown@1.6.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
       '@vue/babel-plugin-jsx':
         specifier: catalog:libs
         version: 3.0.0(@babel/core@8.1.9)
@@ -432,7 +432,7 @@ importers:
         version: 1.0.0
       rolldown-plugin-dts:
         specifier: catalog:libs
-        version: 0.31.3(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)
+        version: 0.31.3(@vue/language-core@3.4.6)(rolldown@1.6.0)(typescript@6.0.3)
       rolldown-plugin-require-cjs:
         specifier: catalog:libs
         version: 0.4.2(rolldown@1.6.0)
@@ -453,10 +453,10 @@ importers:
         version: 0.5.2(eslint@10.17.0(jiti@2.7.0))(prettier@3.10.3)(rolldown@1.6.0)(typescript@6.0.3)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       tsdown:
         specifier: catalog:cli
-        version: 0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
+        version: 0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.6)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
       tsdown-preset-sxzz:
         specifier: catalog:libs
-        version: 0.7.1(tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))
+        version: 0.7.1(tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.6)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))))
       unloader:
         specifier: catalog:cli
         version: 0.10.2
@@ -1793,11 +1793,11 @@ packages:
   '@vitest/spy@5.1.2':
     resolution: {integrity: sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==}
 
-  '@volar/language-core@2.5.0-alpha.3':
-    resolution: {integrity: sha512-c7sWPtwX2cPdTqRrfp6mVZD/LJIevtzuqGia6FW8IZtQ1rL2nfbhCO47oUVbaIkdDxIH3dL3B2yjfuRyQdMHyg==}
+  '@volar/language-core@2.5.0-alpha.4':
+    resolution: {integrity: sha512-pRMUozXlMzKKMlRPC7TG2IfevogdRS6HBkLsXkJeC7A9F48z+WVuFFA3hXtLJ08XUMdDnNS2bR/zaXFj0NZ2dA==}
 
-  '@volar/source-map@2.5.0-alpha.3':
-    resolution: {integrity: sha512-mygjWzsByJmlXUGYZeURQ6R1keyOyTY/M9y9M/Wkfp7nxtvgyct04OGBi3qyocpV3PxSa5JQD+IHJJvbj6CunQ==}
+  '@volar/source-map@2.5.0-alpha.4':
+    resolution: {integrity: sha512-y1hOLvxW8KLmYLb8yALXXPDjFf6Sz6Cq/F4t8MYZlccVDTkoOrlgd8coWFCusEdwBfFJHGwOsHKSLdo5w6y/Kw==}
 
   '@vue/babel-helper-vue-transform-on@3.0.0':
     resolution: {integrity: sha512-hN187ay+i8cHBSYVpBvg8DN3RHRcmjyv4Otzemc3ZUlW7RJSXsj2e6yXelPD6rus5ROU16c2O9K5Wk3FUOsdmw==}
@@ -1829,8 +1829,8 @@ packages:
   '@vue/compiler-ssr@3.5.49':
     resolution: {integrity: sha512-CHKscVttNy2VmTAu7RzC9NF9K71kbFhpm3nTscC9aHF8RJ4Z7kJltTLXWmlJbcPkoqoGyjdmbfhuFY8eAibewg==}
 
-  '@vue/language-core@3.4.5':
-    resolution: {integrity: sha512-ct2Oil8j2jnVMcCvUPx2bfPMIl9HucOTsjGPHfR66AVUfQybFQPP+0mDgcp3/IPI7PbWyzj2glBY9oVEpldR2w==}
+  '@vue/language-core@3.4.6':
+    resolution: {integrity: sha512-IpQ9lq5et41hCgB6paxq1pb7D1HC3MRrAf61r+XQLTyZrgEvKbbHnYwxkZGDVpgQhrINbhUr9tQJ8COVxrACCQ==}
 
   '@vue/reactivity@3.5.49':
     resolution: {integrity: sha512-ySUqRl38T1dd1JcWVnOh+bwsgjoldqGvagZw5BFZQtYWTa5XjNlIPGl4LaJUefqF1+k9g5z33SCUQP4KoTEfyg==}
@@ -2092,8 +2092,8 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  ci-info@4.5.0:
-    resolution: {integrity: sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==}
+  ci-info@4.6.0:
+    resolution: {integrity: sha512-cT43wWlggUbkNe0aQQo9qvHOnvrFdIQ8M2wJTz8Ezn3jHLpXpN+DQaOVLC/F7+51mk3WFmqiX3Jf5G5orCxffg==}
     engines: {node: '>=8'}
 
   cjs-module-lexer@1.4.3:
@@ -2235,8 +2235,8 @@ packages:
     resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
     engines: {node: '>=14'}
 
-  enhanced-resolve@5.28.0:
-    resolution: {integrity: sha512-EgtAtmN3lRLQKxte2iXkH9Bfs/cvmd/t/gaCwwKEGVpJA9dBjeat0EjwmLmnVaVEamuCu69AZjah5ICmOxB6Ag==}
+  enhanced-resolve@5.29.0:
+    resolution: {integrity: sha512-KM4F/Lc4VUoMZgUOadihSzih4E8VYBhqACwPFmlPMvzYQ1WVzaqu4otwOQPsV54iA57LRrDpwIOakcWiqT260g==}
     engines: {node: '>=10.13.0'}
 
   entities@7.0.1:
@@ -2731,8 +2731,8 @@ packages:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
 
-  jose@6.3.1:
-    resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
+  jose@6.3.2:
+    resolution: {integrity: sha512-UvVSGOCrmuoy7cJSOD4tct89DSWIWemLHtw0A0JvnintS4Kt8WFfefj6zi6LAOMFZiavWQBrPhQRRMCqLIqzTQ==}
 
   js-tokens@10.0.3:
     resolution: {integrity: sha512-hnxC4JqFGFv1VxK/R5b7j+0IrrwQlaGkMk/QDe6Ft3J58/5EPrsIMuvjwoxGwtemG98IKH0XtgE1nBOxfImggA==}
@@ -4360,7 +4360,7 @@ snapshots:
       cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.2
-      jose: 6.3.1
+      jose: 6.3.2
       pkce-challenge: 5.0.2
       zod: 4.6.7
 
@@ -4820,13 +4820,13 @@ snapshots:
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
-  '@sxzz/test-utils@0.5.20(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@sxzz/test-utils@0.5.20(@vue/language-core@3.4.6)(rolldown@1.6.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
       vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
     optionalDependencies:
-      '@vue/language-core': 3.4.5
+      '@vue/language-core': 3.4.6
       rolldown: 1.6.0
       typescript: 6.0.3
 
@@ -4986,11 +4986,11 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  '@volar/language-core@2.5.0-alpha.3':
+  '@volar/language-core@2.5.0-alpha.4':
     dependencies:
-      '@volar/source-map': 2.5.0-alpha.3
+      '@volar/source-map': 2.5.0-alpha.4
 
-  '@volar/source-map@2.5.0-alpha.3': {}
+  '@volar/source-map@2.5.0-alpha.4': {}
 
   '@vue/babel-helper-vue-transform-on@3.0.0': {}
 
@@ -5046,9 +5046,9 @@ snapshots:
       '@vue/compiler-dom': 3.5.49
       '@vue/shared': 3.5.49
 
-  '@vue/language-core@3.4.5':
+  '@vue/language-core@3.4.6':
     dependencies:
-      '@volar/language-core': 2.5.0-alpha.3
+      '@volar/language-core': 2.5.0-alpha.4
       '@vue/compiler-dom': 3.5.49
       '@vue/shared': 3.5.49
       alien-signals: 3.2.1
@@ -5258,7 +5258,7 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  ci-info@4.5.0: {}
+  ci-info@4.6.0: {}
 
   cjs-module-lexer@1.4.3: {}
 
@@ -5359,7 +5359,7 @@ snapshots:
 
   empathic@2.1.0: {}
 
-  enhanced-resolve@5.28.0:
+  enhanced-resolve@5.29.0:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.6
@@ -5485,7 +5485,7 @@ snapshots:
   eslint-plugin-n@18.6.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0))
-      enhanced-resolve: 5.28.0
+      enhanced-resolve: 5.29.0
       eslint: 10.17.0(jiti@2.7.0)
       eslint-plugin-es-x: 7.8.0(eslint@10.17.0(jiti@2.7.0))
       get-tsconfig: 4.14.8
@@ -5552,7 +5552,7 @@ snapshots:
       browserslist: 4.30.1
       change-case: 5.4.4
       character-entities-html4: 2.1.0
-      ci-info: 4.5.0
+      ci-info: 4.6.0
       core-js-compat: 3.52.0
       detect-indent: 7.0.2
       entities: 8.1.0
@@ -5844,7 +5844,7 @@ snapshots:
 
   jiti@2.7.0: {}
 
-  jose@6.3.1: {}
+  jose@6.3.2: {}
 
   js-tokens@10.0.3: {}
 
@@ -6659,14 +6659,14 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
-  rolldown-plugin-dts@0.31.3(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3):
+  rolldown-plugin-dts@0.31.3(@vue/language-core@3.4.6)(rolldown@1.6.0)(typescript@6.0.3):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.6.0
       yuku: 0.30.2
     optionalDependencies:
-      '@vue/language-core': 3.4.5
+      '@vue/language-core': 3.4.6
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
@@ -6847,13 +6847,13 @@ snapshots:
     dependencies:
       muggle-string: 0.4.1
 
-  tsdown-preset-sxzz@0.7.1(tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))):
+  tsdown-preset-sxzz@0.7.1(tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.6)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))):
     dependencies:
       '@arethetypeswrong/core': 0.18.5
       publint: 0.3.25
-      tsdown: 0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
+      tsdown: 0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.6)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
 
-  tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))):
+  tsdown@0.23.13(@arethetypeswrong/core@0.18.5)(@vue/language-core@3.4.6)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -6863,7 +6863,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.6.0
-      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)
+      rolldown-plugin-dts: 0.31.3(@vue/language-core@3.4.6)(rolldown@1.6.0)(typescript@6.0.3)
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
@@ -7173,7 +7173,7 @@ snapshots:
 
   unplugin-vue-named-export@0.10.2(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
-      '@vue/language-core': 3.4.5
+      '@vue/language-core': 3.4.6
       muggle-string: 0.4.1
       rolldown-string: 0.3.1(rolldown@1.6.0)
       unplugin: 3.8.0(rolldown@1.6.0)(unloader@0.10.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
